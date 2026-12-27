@@ -1,2 +1,2 @@
-# Data-Analyst_SQL-Python
+# QuickBites personal capstone project
 Personal projects
